@@ -1,1 +1,1 @@
-C++ Project that is for calculation of code PerfomanceAnalyzer!
+C++ Project that is designing for calculation of code PerfomanceAnalyzer!
